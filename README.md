@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-Cse student in Amrita Vishwa Vidyapeetham Amaravati<br>🌱 I’m currently learning python<br>I'm currently learning java 
+Cse student in Amrita Vishwa Vidyapeetham Amaravati<br>🌱 I’m currently learning python and Java <br>
 
 
 ## 🌐 Socials:
